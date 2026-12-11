@@ -12,5 +12,44 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
+    groups:
+      php-cs-fixer/typo3-coding-standards:
+        applies-to: version-updates
+        patterns:
+          - "friendsofphp/php-cs-fixer"
+          - "typo3/coding-standards"
+        update-types:
+          - "minor"
+          - "patch"
+      phpunit:
+        applies-to: version-updates
+        patterns:
+          - "phpunit/*"
+        update-types:
+          - "minor"
+          - "patch"
+      phpstan/rector:
+        applies-to: version-updates
+        patterns:
+          - "phpstan/*"
+          - "rector/rector"
+          - "ssch/typo3-rector*"
+        update-types:
+          - "minor"
+          - "patch"
+      symfony:
+        applies-to: version-updates
+        patterns:
+          - "symfony/*"
+        update-types:
+          - "minor"
+          - "patch"
+    ignore:
+      - dependency-name: "phpunit/phpunit"
+        update-types: [ "version-update:semver-major" ]
+      - dependency-name: "typo3/coding-standards"
+        update-types: [ "version-update:semver-major" ]
+      - dependency-name: "symfony/*"
+        update-types: [ "version-update:semver-major" ]
     versioning-strategy: "increase"
     open-pull-requests-limit: 10
