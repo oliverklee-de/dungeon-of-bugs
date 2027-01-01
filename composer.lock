@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ec0da39106cb833313cedbffe8a4ce53",
+    "content-hash": "42542ca810cac7a37c9e559c2ee3601a",
     "packages": [
         {
             "name": "psr/container",
@@ -2857,16 +2857,16 @@
         },
         {
             "name": "phpunit/phpunit",
-            "version": "12.5.51",
+            "version": "12.5.52",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/phpunit.git",
-                "reference": "3f21adba3b275ccacd54111ec1e6137d73b7761d"
+                "reference": "01efeed9d1975fdc87d3c66ed67b59342c3c1609"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/3f21adba3b275ccacd54111ec1e6137d73b7761d",
-                "reference": "3f21adba3b275ccacd54111ec1e6137d73b7761d",
+                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/01efeed9d1975fdc87d3c66ed67b59342c3c1609",
+                "reference": "01efeed9d1975fdc87d3c66ed67b59342c3c1609",
                 "shasum": ""
             },
             "require": {
@@ -2879,7 +2879,7 @@
                 "phar-io/manifest": "^2.0.4",
                 "phar-io/version": "^3.2.1",
                 "php": ">=8.3",
-                "phpunit/php-code-coverage": "^12.5.11",
+                "phpunit/php-code-coverage": "^12.5.12",
                 "phpunit/php-file-iterator": "^6.0.2",
                 "phpunit/php-invoker": "^6.0.0",
                 "phpunit/php-text-template": "^5.0.1",
@@ -2894,7 +2894,7 @@
                 "sebastian/recursion-context": "^7.0.1",
                 "sebastian/type": "^6.0.4",
                 "sebastian/version": "^6.0.2",
-                "staabm/side-effects-detector": "^1.0.5"
+                "staabm/side-effects-detector": "^1.0.6"
             },
             "bin": [
                 "phpunit"
@@ -2934,7 +2934,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/phpunit/issues",
                 "security": "https://github.com/sebastianbergmann/phpunit/security/policy",
-                "source": "https://github.com/sebastianbergmann/phpunit/tree/12.5.51"
+                "source": "https://github.com/sebastianbergmann/phpunit/tree/12.5.52"
             },
             "funding": [
                 {
@@ -2942,7 +2942,7 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-12-25T13:18:43+00:00"
+            "time": "2026-12-29T06:16:55+00:00"
         },
         {
             "name": "psr/event-dispatcher",
